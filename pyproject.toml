@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bluetooth-mcp-server"
+version = "0.1.0"
+description = "Proof-of-concept MCP server exposing macOS BLE scan via FastAPI."
+readme = "Docs/Bluetooth_MCP_Server_PRD.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.27.0",
+    "bleak>=0.21.1",
+    "openai-agents>=0.1.5"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-asyncio>=0.23",
+]
+
+[tool.setuptools]
+packages = ["app"]
+package-dir = { "app" = "src/app" }

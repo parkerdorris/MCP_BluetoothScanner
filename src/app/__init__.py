@@ -1,0 +1,2 @@
+"""Bluetooth MCP server package."""
+
